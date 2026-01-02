@@ -1,4 +1,5 @@
-# AI Resume Builder
+
+# AI Resume Builder — Moksh Jain
 
 ## Project Overview
 
@@ -132,8 +133,13 @@ Follow these instructions to set up and run the project locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/adiyaan010205/AI-Resume-Builder.git
+git clone https://github.com/Jain-Moksh/AI-Resume-Builder.git
 cd AI-Resume-Builder
+---
+
+For questions or collaboration, contact me at [mokshjaindev@gmail.com](mailto:mokshjaindev@gmail.com).
+
+Copyright (c) 2026 Moksh Jain
 ```
 
 ### 2. Backend Setup
